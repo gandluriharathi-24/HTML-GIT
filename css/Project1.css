@@ -1,0 +1,46 @@
+body {
+  background-color: lightblue;
+  color: navy;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+h1 {
+  background-color: orange;
+  -webkit-text-stroke: 2px black;
+  text-radius: 10px;
+}
+h2 {
+  background-color: yellow;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+audio {
+  width: 50%;
+  box-shadow: 20px-10px 10px aqua;
+  border-radius: 40px;
+}
+del {
+  background-color: red;
+  color: thistle;
+}
+ins {
+  color: green;
+}
+video {
+  box-shadow: 20px 40px 70px rgb(213, 130, 238);
+  border-radius: 25px;
+  border: 2px solid red;
+}
+img {
+  border-radius: 25px;
+  box-shadow: 20px 20px 70px violet;
+  border: 2px solid blue;
+  margin-right: 20px;
+}
+mark {
+  color: brown;
+}
+p {
+  color: purple;
+}
